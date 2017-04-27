@@ -30,10 +30,12 @@ please confirm - file is present on given path
  As error clearly states that there is no test script to execute 
 Check that , In Test suite , you have marked "r" against at least one script file. 
 
-* ####I am getting error as  "Error Occurred in FindExecTestscript function null"
+* #### I am getting error as  "Error Occurred in FindExecTestscript function null"
+
 Check your Test Suite file - Control is not able to find any file name in test suite file.
 
 * #### Error coming as E:\Open2Test\Open2Test_Selenium\SampleScript\TestOR\DemoOR1.xlsx (The system cannot find the file specified)Test end. 
+
 This error will occur- when Object repository mentioned in Utility file has different [not matching ] name with actual object repository. 
 
 * #### Error coming as  No proper Test Suite is defined in Selenium Utility file. Give the correct Test Suite name.
